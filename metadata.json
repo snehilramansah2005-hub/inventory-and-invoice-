@@ -1,0 +1,5 @@
+{
+  "name": "HardwarePro Inventory & Invoices",
+  "description": "A professional inventory management and invoicing system designed for hardware stores. Features authentications, stock tracking, sales invoicing with PDF export, and AI-powered product description generation.",
+  "requestFramePermissions": []
+}
